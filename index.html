@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Title</title>
+
+</head>
+<body>
+<h1>привет ты наверное устал</h1>
+<input id="da" placeholder="веди секретный код для входа">
+<button id="mult">войти</button>
+<p><a href="index3.html"><button>вход в зону отдыха</button></a></p>
+<script>
+    const pole = document.getElementById('da');
+    const vhod = document.getElementById('mult');
+    vhod.addEventListener('click', kod);
+        function kod() {
+            const da = pole.value;
+            if (da !== 'отдых') {
+                alert('не тот код');
+                return;
+            }
+        }
+
+</script>
+</body>
+</html>
